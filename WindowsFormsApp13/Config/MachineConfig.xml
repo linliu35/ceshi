@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MachineConfig>
+	<MachineGroups>
+		<MachineGroup>
+			<Id>1</Id>
+			<Name>test1</Name>
+			<Type>SM6000/8000</Type>
+		</MachineGroup>
+		<MachineGroup>
+			<Id>2</Id>
+			<Name>test2</Name>
+			<Type>SM1800/2500/2600/5500</Type>
+		</MachineGroup>
+	</MachineGroups>
+	<Machines>
+		<Machine>
+			<Id>1</Id>
+			<Name>test1</Name>
+			<Number>13</Number>
+			<GroupId>1</GroupId>
+		</Machine>
+		<Machine>
+			<Id>2</Id>
+			<Name>test2</Name>
+			<Number>2</Number>
+			<GroupId>2</GroupId>
+		</Machine>
+	</Machines>
+</MachineConfig>
